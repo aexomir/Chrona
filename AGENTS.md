@@ -99,6 +99,10 @@ assuming something belongs where it sits.
   queries the helper's on-disk ledger asynchronously. There is no on-device accumulator — the
   old `journal-store.ts` was deleted. Sessions carry an optional `apps?: AppUsage[]`, rendered
   in three places (`SessionRow`, `timeline/[id].tsx`, `DragOverlay`) that must stay in sync.
+- **iOS 27 SDK requires the UIScene lifecycle**, and Expo's generated `AppDelegate` still builds
+  its own `UIWindow`, which makes the app trap at launch. `plugins/withSceneLifecycle.js` adds the
+  scene manifest and a `SceneDelegate`, and strips the window from `AppDelegate`. If prebuild
+  throws "AppDelegate.swift changed shape" after an Expo upgrade, update the regex in the plugin.
 - **Screenshots need a Release build.** Debug builds render expo-dev-client's floating menu
   button, which lands in every capture. Timeline session rows expose no accessibility text,
   so Maestro must select them by position. The splash runs ~1.5s and the Dashboard fades in
