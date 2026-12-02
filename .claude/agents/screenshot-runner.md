@@ -12,7 +12,7 @@ the README, so it has to look like a shipped product.
 
 1. **Build Release.** `npx expo run:ios --configuration Release --device "iPhone 17 Pro"`
 2. **Seed data.** In the app: Settings → tap "Chrona" at the bottom five times → DBG →
-   Seed Demo Data → Replace. Source is `features/dev/seed-demo-data.ts`.
+   Seed Demo Data → Replace. Source is `features/sessions/seed-demo-data.ts`.
 3. **Capture and frame.** `bun run screenshots:ios` — runs every flow in
    `.maestro/screenshots/`, then fastlane `frameit`.
 4. **Optimise and compose.** `bash scripts/readme-images.sh` — resizes to WebP and builds

@@ -4,7 +4,7 @@ import { useSessionsStore, type Session } from "@/features/sessions/sessions-sto
 import {
   formatDuration,
 } from "@/features/timeline/timeline-utils";
-import { useMergeContext } from "@/features/timeline/merge/merge-context";
+import { useMergeContext } from "@/features/timeline/merge-context";
 import { Image } from "expo-image";
 import { Text, View } from "react-native";
 import Animated, {

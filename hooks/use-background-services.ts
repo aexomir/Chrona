@@ -1,6 +1,6 @@
 import { startAutoTracker, stopAutoTracker } from "@/features/auto-track/auto-tracker";
 import { useUntrackedStore } from "@/features/auto-track/untracked-store";
-import { startIdleHandler, stopIdleHandler } from "@/features/idle/idle-handler";
+import { startIdleHandler, stopIdleHandler } from "@/features/auto-track/idle-handler";
 import { startAppCatalog, stopAppCatalog } from "@/features/intelligence/app-catalog";
 import { drainPendingUsage } from "@/features/intelligence/pending-usage-store";
 import { useProjects } from "@/features/projects/projects-store";

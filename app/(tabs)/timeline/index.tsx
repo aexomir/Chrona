@@ -1,4 +1,4 @@
-import { StaticAuraBackground } from "@/features/aurora/static-aura-background";
+import { StaticAuraBackground } from "@/features/aurora/components/static-aura-background";
 import { useAuroraTheme } from "@/features/aurora/use-aurora-theme";
 import { findOverlappingEvents } from "@/features/calendar/calendar";
 import { useCalendarStore } from "@/features/calendar/calendar-store";
@@ -11,8 +11,8 @@ import { GapSeparator } from "@/features/timeline/components/gap-separator";
 import { LiveSessionRow } from "@/features/timeline/components/live-session-row";
 import { SessionRow } from "@/features/timeline/components/session-row";
 import { TimelineEmptyState } from "@/features/timeline/components/timeline-empty-state";
-import { DragOverlay } from "@/features/timeline/merge/drag-overlay";
-import { MergeProvider, useMergeContext } from "@/features/timeline/merge/merge-context";
+import { DragOverlay } from "@/features/timeline/components/drag-overlay";
+import { MergeProvider, useMergeContext } from "@/features/timeline/merge-context";
 import {
   type AugmentedItem,
   type BaseItem,

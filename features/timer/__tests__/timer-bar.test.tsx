@@ -1,7 +1,7 @@
 import { fireEvent, render, screen } from "@testing-library/react-native";
 import React from "react";
 
-import { TimerBar } from "../timer-bar";
+import { TimerBar } from "../components/timer-bar";
 
 import { useCalendarStore } from "@/features/calendar/calendar-store";
 import { useUntrackedStore } from "@/features/auto-track/untracked-store";

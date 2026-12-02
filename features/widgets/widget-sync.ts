@@ -1,4 +1,4 @@
-import type { Project } from "@/constants/projects";
+import type { Project } from "@/features/projects/projects-constants";
 import type { Session } from "@/features/sessions/sessions-store";
 import chronaTimeWidget from "@/widgets/chrona-time-widget";
 import timelineWidget, { type TimelineWidgetSession } from "@/widgets/timeline-widget";

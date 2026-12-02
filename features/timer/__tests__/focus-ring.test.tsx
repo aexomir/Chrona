@@ -1,7 +1,7 @@
 import { render, screen } from "@testing-library/react-native";
 import React from "react";
 
-import { FocusRing } from "../focus-ring";
+import { FocusRing } from "../components/focus-ring";
 import { useProjects } from "@/features/projects/projects-store";
 import { useSessionsStore } from "@/features/sessions/sessions-store";
 import { useTimerStore } from "@/features/timer/timer-store";

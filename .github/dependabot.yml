@@ -17,7 +17,7 @@ updates:
     ignore:
       # Pinned in both dependencies and resolutions to match the version
       # heroui-native was compiled against. Bumping it independently breaks the
-      # build — see .claude/conventions/code-style.md.
+      # build — see AGENTS.md.
       - dependency-name: react-native-worklets
 
       # 1.1 rewrote BottomSheet on top of @lodev09/react-native-true-sheet (a

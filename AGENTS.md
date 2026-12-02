@@ -61,14 +61,19 @@ These are firm. Violating them is the most common reason a change gets rejected.
 
 ```
 app/                    expo-router routes; (tabs)/ holds the four tabs
-features/<domain>/      store + logic + components, colocated
+features/<domain>/      store + logic at the root, components/, __tests__/, use-*.ts hooks
+components/             shared UI used by more than one screen
+hooks/                  app-level hooks (toast, background services)
 modules/chrona-stream/  native Expo module — Bonjour, TCP, NDJSON, auth
-widgets/                widgets and Live Activity, authored in TypeScript
+widgets/                widget and Live Activity definitions, authored in TypeScript
 ChronaHelper/           the macOS app (Swift)
 lib/                    cross-feature Reanimated shared values
 storage/index.ts        encrypted MMKV adapter for Zustand persist
 constants/theme.ts      Colors, Semantic, TextAlpha, Neutral
 ```
+
+Files are kebab-case. Inside a feature, `.tsx` components go in `components/`; stores, logic
+and hooks stay flat at the feature root.
 
 Navigation: a single root `Stack` with `(tabs)` as its only screen. Four tab triggers —
 Dashboard, Timeline, Stats, Search (icon-only, `role="search"`). `TimerBar` renders as
@@ -94,6 +99,10 @@ assuming something belongs where it sits.
   queries the helper's on-disk ledger asynchronously. There is no on-device accumulator — the
   old `journal-store.ts` was deleted. Sessions carry an optional `apps?: AppUsage[]`, rendered
   in three places (`SessionRow`, `timeline/[id].tsx`, `DragOverlay`) that must stay in sync.
+- **iOS 27 SDK requires the UIScene lifecycle**, and Expo's generated `AppDelegate` still builds
+  its own `UIWindow`, which makes the app trap at launch. `plugins/withSceneLifecycle.js` adds the
+  scene manifest and a `SceneDelegate`, and strips the window from `AppDelegate`. If prebuild
+  throws "AppDelegate.swift changed shape" after an Expo upgrade, update the regex in the plugin.
 - **Screenshots need a Release build.** Debug builds render expo-dev-client's floating menu
   button, which lands in every capture. Timeline session rows expose no accessibility text,
   so Maestro must select them by position. The splash runs ~1.5s and the Dashboard fades in
@@ -101,18 +110,8 @@ assuming something belongs where it sits.
 
 ## Design
 
-Calm, precise, minimal — like a high-end watch or a well-edited notebook. Dark-first, deep
-near-blacks (`#18181b`, `#1a1a1c`) with the aurora shader as the expressive layer. Project
-colors are vivid but used sparingly. Typography does the work: generous negative tracking on
-large numbers, tight hierarchies.
-
-Restraint is the feature. When in doubt, remove.
-
-**Anti-references:** no playful/bubbly productivity energy, no gamification, no badges or
-reward animations, no heavy gradients on text, no nagging notifications. Dynamic elements
-(the aurora, the streak, timer-bar suggestions) are ambient feedback, not alerts.
-
-Full context in [`.claude/conventions/design.md`](.claude/conventions/design.md).
+Calm, precise, minimal. Restraint is the feature — when in doubt, remove. Full context in
+[`.claude/conventions/design.md`](.claude/conventions/design.md).
 
 ## Don't
 

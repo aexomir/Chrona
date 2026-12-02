@@ -1,6 +1,6 @@
 import { AnimatedHeaderScrollView } from "@/components/animated-header-scroll-view";
-import { DeleteRow, FieldLabel, RuleInput } from "@/components/rule-form";
-import { StaticAuraBackground } from "@/features/aurora/static-aura-background";
+import { DeleteRow, FieldLabel, RuleInput } from "@/features/auto-track/components/rule-form";
+import { StaticAuraBackground } from "@/features/aurora/components/static-aura-background";
 import { useAuroraTheme } from "@/features/aurora/use-aurora-theme";
 import {
   useTrackingRulesStore,

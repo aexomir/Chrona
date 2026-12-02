@@ -1,4 +1,4 @@
-import { PROJECTS, type Project } from "@/constants/projects";
+import { PROJECTS, type Project } from "@/features/projects/projects-constants";
 import { mmkvStorage } from "@/storage";
 import { create } from "zustand";
 import { persist } from "zustand/middleware";

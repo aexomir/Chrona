@@ -1,5 +1,5 @@
 import { Semantic } from '@/constants/theme';
-import type { Project } from '@/constants/projects';
+import type { Project } from '@/features/projects/projects-constants';
 import { computeStreak, formatHourLabel } from '@/features/analytics/stats-utils';
 import type { Session } from '@/features/sessions/sessions-store';
 

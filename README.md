@@ -293,16 +293,14 @@ app/                          expo-router routes
 
 features/                     One folder per domain: store, logic, components
 ├── analytics/                Streaks, consistency, hour buckets, stats UI
-├── auto-track/               Rules, matcher, auto-tracker, untracked hints
+├── auto-track/               Rules, matcher, auto-tracker, idle handler, untracked hints
 ├── aurora/                   Skia shader, intensity detection, theme hook
 ├── calendar/                 Calendar access, mappings, active-event suggestion
-├── dev/                      Demo-data seeder (screenshots only)
-├── idle/                     Reacts to the Mac's idle events
 ├── intelligence/             Usage queries against the Mac ledger, backfill queue
 ├── onboarding/               Slides
-├── projects/                 Projects store
+├── projects/                 Projects store and preset projects
 ├── search/                   Keyword intent parsing and answer formatting
-├── sessions/                 Session model, store, merge
+├── sessions/                 Session model, store, merge, demo-data seeder (screenshots only)
 ├── settings/                 Four persisted preferences
 ├── stream/                   Mac connection state and pairing
 ├── timeline/                 Date helpers, rows, drag-to-merge
@@ -314,6 +312,8 @@ widgets/                      Widget and Live Activity definitions (TypeScript)
 ChronaHelper/                 The macOS menu bar app (Swift)
 lib/                          Cross-feature Reanimated shared values
 storage/                      Encrypted MMKV adapter for Zustand persist
+components/                   Shared UI used by more than one screen
+hooks/                        App-level hooks (toast, background services)
 constants/theme.ts            Colors, Semantic, TextAlpha, Neutral
 ```
 
@@ -390,7 +390,7 @@ bash scripts/readme-images.sh # resizes to WebP and composes the hero
 ```
 
 Capture flows live in `.maestro/screenshots/`. The seeded data comes from
-`features/dev/seed-demo-data.ts` and is only reachable with developer mode on. Use a
+`features/sessions/seed-demo-data.ts` and is only reachable with developer mode on. Use a
 **Release** build — debug builds show expo-dev-client's floating menu button, and it ends
 up in every capture.
 

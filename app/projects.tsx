@@ -14,7 +14,7 @@ import {
   TouchableOpacity,
   View,
 } from "react-native";
-import { type Project } from "@/constants/projects";
+import { type Project } from "@/features/projects/projects-constants";
 
 const PROJECT_COLORS = [
   "#ef4444",
