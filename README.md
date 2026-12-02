@@ -390,7 +390,7 @@ bash scripts/readme-images.sh # resizes to WebP and composes the hero
 ```
 
 Capture flows live in `.maestro/screenshots/`. The seeded data comes from
-`features/dev/seed-demo-data.ts` and is only reachable with developer mode on. Use a
+`features/sessions/seed-demo-data.ts` and is only reachable with developer mode on. Use a
 **Release** build — debug builds show expo-dev-client's floating menu button, and it ends
 up in every capture.
 
