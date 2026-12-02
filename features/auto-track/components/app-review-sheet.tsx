@@ -1,4 +1,4 @@
-import { AppReviewView } from "@/components/app-review-view";
+import { AppReviewView } from "@/features/auto-track/components/app-review-view";
 import { usePendingReviewStore } from "@/features/auto-track/pending-review-store";
 import { BottomSheet } from "heroui-native";
 

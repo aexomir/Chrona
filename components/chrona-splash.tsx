@@ -1,4 +1,4 @@
-import { getAtmosphereColors } from "@/features/aurora/atmosphereColors";
+import { getAtmosphereColors } from "@/features/aurora/atmosphere-colors";
 import { heroProgress } from "@/lib/hero-animation";
 import { useSettingsStore } from "@/features/settings/settings-store";
 import { useEffect, useState } from "react";

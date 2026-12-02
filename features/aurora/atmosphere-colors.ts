@@ -1,4 +1,4 @@
-import { AtmosphereState } from './atmosphereDetector';
+import { AtmosphereState } from './atmosphere-detector';
 
 export interface AtmosphereColors {
   background: [number, number, number, number]; // RGBA [0-255]

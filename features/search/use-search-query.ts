@@ -1,4 +1,4 @@
-import type { Project } from "@/constants/projects";
+import type { Project } from "@/features/projects/projects-constants";
 import type { SearchResultSpec } from "@/features/search/component-spec";
 import {
   parseQueryTimeframe,

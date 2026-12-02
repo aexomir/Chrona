@@ -10,11 +10,11 @@ import {
   type Timeframe,
   formatFocusTime,
 } from "@/features/analytics/stats-utils";
-import { StaticAuraBackground } from "@/features/aurora/static-aura-background";
+import { StaticAuraBackground } from "@/features/aurora/components/static-aura-background";
 import { useAuroraTheme } from "@/features/aurora/use-aurora-theme";
 import { useProjects } from "@/features/projects/projects-store";
 import { useSessionsStore } from "@/features/sessions/sessions-store";
-import { useStatsData } from "@/hooks/use-stats-data";
+import { useStatsData } from "@/features/analytics/use-stats-data";
 import * as Haptics from "expo-haptics";
 import { LinearGradient } from "expo-linear-gradient";
 import { ScrollShadow, Tabs } from "heroui-native";

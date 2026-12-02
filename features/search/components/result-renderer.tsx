@@ -15,7 +15,7 @@ import { StreakCallout } from "@/features/analytics/components/streak-callout";
 import { InsightCard } from "@/features/search/components/insight-card";
 import { SuggestedFollowUps } from "@/features/search/components/suggested-follow-ups";
 
-import type { Project } from "@/constants/projects";
+import type { Project } from "@/features/projects/projects-constants";
 import type { CalendarEvent } from "@/features/calendar/calendar";
 import { findOverlappingEvents } from "@/features/calendar/calendar";
 import type { Insight, GeneratedResult } from "@/features/search/search-result";

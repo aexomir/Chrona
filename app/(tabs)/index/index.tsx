@@ -1,8 +1,8 @@
-import { Atmosphere } from "@/features/aurora/atmosphere";
-import { SessionConstellation } from "@/features/aurora/session-constellation";
+import { Atmosphere } from "@/features/aurora/components/atmosphere";
+import { SessionConstellation } from "@/features/aurora/components/session-constellation";
 import { useSessionsStore } from "@/features/sessions/sessions-store";
 import { useSettingsStore } from "@/features/settings/settings-store";
-import { FocusRing } from "@/features/timer/focus-ring";
+import { FocusRing } from "@/features/timer/components/focus-ring";
 import { heroProgress } from "@/lib/hero-animation";
 import { scrubProgress } from "@/lib/scrub-playback";
 import { Stack, useRouter } from "expo-router";

@@ -1,4 +1,4 @@
-import { TimerBar } from "@/features/timer/timer-bar";
+import { TimerBar } from "@/features/timer/components/timer-bar";
 import { NativeTabs } from "expo-router/unstable-native-tabs";
 import { StyleSheet, View } from "react-native";
 

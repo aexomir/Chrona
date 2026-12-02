@@ -1,4 +1,4 @@
-import { PROJECTS } from "@/constants/projects";
+import { PROJECTS } from "@/features/projects/projects-constants";
 import { TextAlpha } from "@/constants/theme";
 import { ContinueLink } from "@/features/onboarding/components/continue-link";
 import { ProjectTile } from "@/features/onboarding/components/project-tile";

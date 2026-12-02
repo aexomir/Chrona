@@ -37,7 +37,7 @@ Note any lint failures and the shape of the change (files touched, +/- lines) so
 Spawn an `Agent` (`subagent_type: general-purpose`, `run_in_background: false` — you need the result before responding). Do **not** paste the full diff into the prompt; give it the repo path, branch name, and `BASE` ref, and let it run `git diff $BASE` and `Read` files itself with its own tools. Keep the prompt self-contained per the Agent tool's guidance, and explicitly tell it:
 
 - To evaluate strictly from the current state of the repo and the diff — not from any memory, prior session context, or assumptions about intent it wasn't given here.
-- The repo's own conventions live in `CLAUDE.md` and `.claude/conventions/*.md` — check the diff against those (uniwind/`className` styling, `heroui-native` usage, `EXPO_OS` over `Platform.OS`, `React.use`, no `StyleSheet.create`, no manual `useMemo`/`useCallback` given React Compiler is on, etc.) since those are checked-in project docs, not chat memory.
+- The repo's own conventions live in `AGENTS.md` and `.claude/conventions/design.md` — check the diff against those (uniwind/`className` styling, `heroui-native` usage, `EXPO_OS` over `Platform.OS`, `React.use`, no `StyleSheet.create`, no manual `useMemo`/`useCallback` given React Compiler is on, etc.) since those are checked-in project docs, not chat memory.
 - Review dimensions: correctness/bugs, security, adherence to those conventions, test coverage (new code without new/updated tests, or tests that look weakened), unnecessary complexity, naming/readability.
 - Report using the `ReportFindings` tool, most severe first, each with `file`, `line`, a concrete `failure_scenario` (not a vague code-smell), and `verdict` if it can verify the issue actually reproduces.
 

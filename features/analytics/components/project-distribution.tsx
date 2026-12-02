@@ -1,5 +1,5 @@
 import { formatFocusTime } from "@/features/analytics/stats-utils";
-import type { Project } from "@/constants/projects";
+import type { Project } from "@/features/projects/projects-constants";
 import { GlassCard } from "./glass-card";
 import { Image } from "expo-image";
 import { Text, View } from "react-native";

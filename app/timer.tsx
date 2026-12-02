@@ -1,7 +1,7 @@
-import { AppReviewView } from "@/components/app-review-view";
-import type { Project } from "@/constants/projects";
+import { AppReviewView } from "@/features/auto-track/components/app-review-view";
+import type { Project } from "@/features/projects/projects-constants";
 import { Neutral } from "@/constants/theme";
-import { StaticAuraBackground } from "@/features/aurora/static-aura-background";
+import { StaticAuraBackground } from "@/features/aurora/components/static-aura-background";
 import { usePendingUsageStore } from "@/features/intelligence/pending-usage-store";
 import { getAppsForWindow } from "@/features/intelligence/usage-query";
 import { useProjects } from "@/features/projects/projects-store";

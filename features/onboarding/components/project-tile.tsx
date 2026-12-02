@@ -1,4 +1,4 @@
-import type { Project } from "@/constants/projects";
+import type { Project } from "@/features/projects/projects-constants";
 import { Image } from "expo-image";
 import { useEffect } from "react";
 import { Pressable, StyleSheet, View } from "react-native";

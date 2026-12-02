@@ -1,5 +1,5 @@
 import type { Session } from '@/features/sessions/sessions-store';
-import type { Project } from '@/constants/projects';
+import type { Project } from '@/features/projects/projects-constants';
 import type { SearchResultSpec } from '@/features/search/component-spec';
 import type { SearchResult } from '@/features/search/search-result';
 import {

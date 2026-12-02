@@ -3,7 +3,7 @@ import type { CalendarEvent } from "@/features/calendar/calendar";
 import { useAuroraTheme } from "@/features/aurora/use-aurora-theme";
 import { useProjects } from "@/features/projects/projects-store";
 import type { Session } from "@/features/sessions/sessions-store";
-import { useMergeContext } from "@/features/timeline/merge/merge-context";
+import { useMergeContext } from "@/features/timeline/merge-context";
 import * as Haptics from "expo-haptics";
 import { Image } from "expo-image";
 import { Link } from "expo-router";

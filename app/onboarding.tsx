@@ -1,6 +1,6 @@
-import { PROJECTS } from "@/constants/projects";
+import { PROJECTS } from "@/features/projects/projects-constants";
 import { Neutral } from "@/constants/theme";
-import { StaticAuraBackground } from "@/features/aurora/static-aura-background";
+import { StaticAuraBackground } from "@/features/aurora/components/static-aura-background";
 import { useCalendarStore } from "@/features/calendar/calendar-store";
 import { CalendarSlide } from "@/features/onboarding/components/calendar-slide";
 import { ProgressDots } from "@/features/onboarding/components/progress-dots";

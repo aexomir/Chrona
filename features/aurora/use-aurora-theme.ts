@@ -1,4 +1,4 @@
-import { getAtmosphereColors } from '@/features/aurora/atmosphereColors'
+import { getAtmosphereColors } from '@/features/aurora/atmosphere-colors'
 import { useSettingsStore } from '@/features/settings/settings-store'
 
 export type AuroraTheme = {

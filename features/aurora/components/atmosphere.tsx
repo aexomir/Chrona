@@ -1,6 +1,6 @@
-import { getAtmosphereColors } from "@/features/aurora/atmosphereColors";
-import { detectAtmosphere } from "@/features/aurora/atmosphereDetector";
-import { AURORA_SKSL, toFloat3 } from "@/features/aurora/atmosphereShader";
+import { getAtmosphereColors } from "@/features/aurora/atmosphere-colors";
+import { detectAtmosphere } from "@/features/aurora/atmosphere-detector";
+import { AURORA_SKSL, toFloat3 } from "@/features/aurora/atmosphere-shader";
 import { Session } from "@/features/sessions/sessions-store";
 import { useSettingsStore } from "@/features/settings/settings-store";
 import { Canvas, Fill, Shader, Skia } from "@shopify/react-native-skia";
